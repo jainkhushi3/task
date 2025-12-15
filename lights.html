@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lights</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+ /* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f7f4ea;
+  color: #1d2b3a;
+}
+
+/* ===== SECTION GRID ===== */
+.products {
+  max-width: 1100px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* ===== CARD HOVER ===== */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+/* ===== IMAGE ===== */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ===== TITLE ===== */
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #1f3b5b;
+}
+
+/* ===== DESCRIPTION ===== */
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* ===== PAGE TITLE ===== */
+h2 {
+  font-size: 2rem;
+  color: #1f3b5b;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .card img {
+    height: 150px;
+  }
+}
+</style>
+<body>
+
+<h2 style="text-align:center; margin:40px 0;">Lighting Categories</h2>
+
+<section class="products">
+  <a href="normal-lights.html" class="card">
+    <img src="lights1.jpg">
+    <h3>Normal Pool Lights</h3>
+    <p>Basic underwater lighting</p>
+  </a>
+
+  <a href="led-lights.html" class="card">
+    <img src="led.jpg">
+    <h3>LED Lights</h3>
+    <p>Energy efficient modern lights</p>
+  </a>
+
+  <a href="solar-lights.html" class="card">
+    <img src="solar.jpg">
+    <h3>Solar Lights</h3>
+    <p>Eco-friendly lighting</p>
+  </a>
+
+  <a href="rgb-lights.html" class="card">
+    <img src="rgb.jpg">
+    <h3>RGB Lights</h3>
+    <p>Color changing lights</p>
+  </a>
+</section>
+
+</body>
+</html>
